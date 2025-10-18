@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY GRID</title>
+    <style>
+        .calc-container{
+            width: 300px;
+            height: 450px;
+            margin: 50px auto;
+            border-radius: 12px;
+            background: #2f2f2f;
+            overflow: hidden;
+        }
+        .display{
+            width: 100%;
+            background: gray;
+            padding-bottom: 50px;
+        }
+        .operator{
+            width: 60px;
+            height: 60px;
+            border-radius: 7px;
+            background-color: #2f2f2f;
+            color: beige;
+            
+
+
+        }
+
+        .buttons{
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+            padding-top: 30px;
+        }
+        .equal{
+            
+            height: 130px;
+            grid-column-start: 4;
+            grid-column-end: 5 ;
+            grid-row-start: 4;
+            grid-row-end: 6;
+
+        }
+        .color{
+            background-color: red;
+        }
+        .operator:hover{
+            background-color: rgb(24, 21, 21);
+        }
+        
+        
+
+
+
+    </style>
+</head>
+<body>
+    <div class="calc-container">
+        <input type="text" class="display">
+        
+        <div class="buttons">
+            <button class="operator">C</button>
+            <button class="operator color">\</button>
+            <button class="operator color">X</button>
+            <button class="operator color">Del</button>
+            <button class="operator">7</button>
+            <button class="operator">8</button>
+            <button class="operator">9</button>
+            <button class="operator">-</button>
+            <button class="operator">4</button>
+            <button class="operator">5</buttonn>
+            <button class="operator">6</button>
+            <button class="operator">+</button>
+            <button class="operator">1</button>
+            <button class="operator">2</button>
+            <button class="operator">3</button>
+            <button class="operator equal">=</button>
+            <button class="operator">%</button>
+            <button class="operator">0</button>
+            <button class="operator">.</button>
+
+        </div>
+        
+    </div>
+</body>
+</html>
